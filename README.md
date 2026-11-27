@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:10243A,100:FF7900&height=220&section=header&text=Yangoo&fontSize=65&fontColor=FFFFFF&desc=Contabilidade%20Digital%20%7C%20Tecnologia%20%7C%20Open%20Source&descSize=17&descAlignY=70" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:10243A,100:FF7900&height=280&section=header&text=Yangoo&fontSize=72&fontColor=FFFFFF&fontAlignY=32&desc=Contabilidade%20Digital%20%7C%20Tecnologia%20%7C%20Open%20Source&descSize=20&descAlignY=52" width="100%" alt="Yangoo Contabilidade Digital"/>
 
 # Yangoo Contabilidade Digital
 
@@ -17,6 +17,14 @@ Contabilidade especializada em negócios digitais e desenvolvimento de soluçõe
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/554734300123)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yangoocontabilidade)
 [![NPM](https://img.shields.io/badge/NPM-CB3837?style=for-the-badge&logo=npm&logoColor=white)](https://www.npmjs.com/~yangoo-contabilidade)
+
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/yangoo_oficial)
+[![Threads](https://img.shields.io/badge/Threads-000000?style=for-the-badge&logo=threads&logoColor=white)](https://www.threads.com/@yangoocontabilidadedigital)
+[![Medium](https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@yangoo)
+[![Quora](https://img.shields.io/badge/Quora-B92B27?style=for-the-badge&logo=quora&logoColor=white)](https://pt.quora.com/profile/Yangoo-Contabilidade-Digital)
+[![Pinterest](https://img.shields.io/badge/Pinterest-BD081C?style=for-the-badge&logo=pinterest&logoColor=white)](https://br.pinterest.com/yangooassessoria/_created/)
+[![Google Maps](https://img.shields.io/badge/Google_Maps-4285F4?style=for-the-badge&logo=googlemaps&logoColor=white)](https://www.google.com/maps/place/Yangoo+Contabilidade+Digital+-+Matriz+Itapema+SC/@-27.139166,-48.5971581,17z/data=!3m1!4b1!4m6!3m5!1s0x94d8b18a0624588f:0x6df515554c301f09!8m2!3d-27.139166!4d-48.5971581!16s%2Fg%2F11qj26_k1h)
+[![Email](https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yangooassessoria@gmail.com)
 
 ![Profile views](https://komarev.com/ghpvc/?username=yangoocontabilidade&label=Visualiza%C3%A7%C3%B5es&color=FF7900&style=flat)
 ![GitHub followers](https://img.shields.io/github/followers/yangoocontabilidade?style=flat&label=Seguidores&color=10243A)
@@ -54,6 +62,8 @@ Parte dessas iniciativas nasce de necessidades encontradas em operações reais 
 | Desenvolvimento | APIs, bibliotecas, componentes e aplicações |
 | Dados abertos | Datasets, bases estruturadas e documentação |
 | Engenharia de software | Implementações, auditorias e testes |
+| Engenharia reversa | Análise técnica de implementações de referência |
+| Computação de baixo nível | Assembly, WebAssembly e utilitários nativos |
 | Tecnologia tributária | Calculadoras, simuladores e motores de cálculo |
 | Produtividade | Ferramentas e utilitários empresariais |
 | Pesquisa | Estudos técnicos e projetos experimentais |
@@ -79,13 +89,16 @@ Linguagens, ferramentas e tecnologias relacionadas aos nossos projetos, estudos 
 ### Dados e infraestrutura
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=sqlite,mysql,postgres,git,github,docker,linux,vscode&perline=8" alt="Dados e infraestrutura"/>
+  <img src="https://skillicons.dev/icons?i=c,wasm,sqlite,mysql,postgres,git,github,docker,linux,vscode&perline=10" alt="Dados e infraestrutura"/>
 </p>
 
 ### Inteligência artificial, integrações e formatos
 
 <div align="center">
 
+![Assembly](https://img.shields.io/badge/Assembly-x86--64-555555?style=for-the-badge)
+![NASM](https://img.shields.io/badge/NASM-555555?style=for-the-badge)
+![WebAssembly](https://img.shields.io/badge/WebAssembly-654FF0?style=for-the-badge&logo=webassembly&logoColor=white)
 ![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
 ![CSV](https://img.shields.io/badge/CSV-217346?style=for-the-badge)
 ![REST API](https://img.shields.io/badge/REST_API-005571?style=for-the-badge)
@@ -118,9 +131,9 @@ As estatísticas são geradas a partir dos dados disponíveis no GitHub. A distr
 
 <div align="center">
 
-<a href="https://github.com/yangoocontabilidade">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=yangoocontabilidade&bg_color=10243A&color=FFFFFF&line=FF7900&point=FFFFFF&area=true&area_color=FF7900&hide_border=true&custom_title=Atividade%20de%20Desenvolvimento" width="100%" alt="Gráfico de atividade da Yangoo"/>
-</a>
+[![Atividade de desenvolvimento](https://github-readme-activity-graph.vercel.app/graph?username=yangoocontabilidade&theme=github-dark&hide_border=true&bg_color=10243A&color=FFFFFF&line=FF7900&point=FFFFFF&area=true&custom_title=Atividade%20de%20Desenvolvimento)](https://github.com/yangoocontabilidade?tab=overview)
+
+[Consultar calendário de contribuições diretamente no GitHub](https://github.com/yangoocontabilidade?tab=overview)
 
 </div>
 
@@ -136,15 +149,31 @@ As estatísticas são geradas a partir dos dados disponíveis no GitHub. A distr
 
 ### Calculadora da Reforma Tributária em JavaScript
 
+[calculadora-rtc](https://github.com/yangoocontabilidade/calculadora-rtc) · [motor-rtc-js](https://github.com/yangoocontabilidade/motor-rtc-js)
+
 Implementação em JavaScript baseada na calculadora oficial da Reforma Tributária do Consumo, com foco em portabilidade, integração e acessibilidade tecnológica.
 
 ### Auditoria da Calculadora Oficial da Reforma Tributária
+
+[auditoria-rtc-regime-regular](https://github.com/yangoocontabilidade/auditoria-rtc-regime-regular)
 
 Estudo técnico independente do código-fonte, das regras de cálculo, da estrutura e do comportamento da calculadora oficial.
 
 ### Dados Abertos da Reforma Tributária
 
+[dados-reforma-tributaria](https://github.com/yangoocontabilidade/dados-reforma-tributaria)
+
 Organização e disponibilização de dados estruturados relacionados à Reforma Tributária brasileira, facilitando pesquisas, integrações e desenvolvimento de aplicações.
+
+### Catálogo de projetos publicados
+
+| Projeto | Descrição |
+|---|---|
+| [calculadora-rtc](https://github.com/yangoocontabilidade/calculadora-rtc) | Calculadora da Reforma Tributária em JavaScript: CBS, IBS e Imposto Seletivo, com alíquotas de 2026 a 2033, projeções identificadas e monofasia de combustíveis. |
+| [motor-rtc-js](https://github.com/yangoocontabilidade/motor-rtc-js) | Implementação em JavaScript do motor de cálculo da RTC, baseada na calculadora oficial da Receita Federal para o regime regular, sem dependências. |
+| [dados-reforma-tributaria](https://github.com/yangoocontabilidade/dados-reforma-tributaria) | Dados abertos sobre CBS, IBS, Imposto Seletivo, Simples Nacional, MEI, cClassTrib e legislação, em formatos como JSON, CSV e SQLite. |
+| [auditoria-rtc-regime-regular](https://github.com/yangoocontabilidade/auditoria-rtc-regime-regular) | Auditoria técnica independente da calculadora oficial da RTC: fórmulas, arredondamentos, regras tributárias, dados e testes. |
+| [cpf-asm](https://github.com/yangoocontabilidade/cpf-asm) | Validador de CPF em Assembly, com WebAssembly de 561 bytes para JavaScript e implementação nativa x86-64 (NASM) para C, Python e outras linguagens. |
 
 <div align="center">
 
@@ -169,11 +198,43 @@ Nossos pacotes podem abranger:
 
 Consulte a documentação de cada pacote para conhecer suas funcionalidades, requisitos, metodologia, licença e instruções de instalação.
 
+### Pacotes publicados
+
+### calculadora-rtc
+
+[![npm version](https://img.shields.io/npm/v/calculadora-rtc?label=Vers%C3%A3o&color=CB3837&logo=npm)](https://www.npmjs.com/package/calculadora-rtc)
+[![npm downloads](https://img.shields.io/npm/dm/calculadora-rtc?label=Downloads%2Fm%C3%AAs&color=10243A)](https://www.npmjs.com/package/calculadora-rtc)
+[![License](https://img.shields.io/github/license/yangoocontabilidade/calculadora-rtc)](https://github.com/yangoocontabilidade/calculadora-rtc)
+
+Calculadora da Reforma Tributária do Consumo em JavaScript, baseada na calculadora oficial da Receita Federal, com alíquotas incorporadas, projeções identificadas e ajustes em relação à implementação de referência.
+
+```bash
+npm install calculadora-rtc
+```
+
+[GitHub](https://github.com/yangoocontabilidade/calculadora-rtc) · [NPM](https://www.npmjs.com/package/calculadora-rtc)
+
+### cpf-asm
+
+[![npm version](https://img.shields.io/npm/v/cpf-asm?label=Vers%C3%A3o&color=CB3837&logo=npm)](https://www.npmjs.com/package/cpf-asm)
+[![npm downloads](https://img.shields.io/npm/dm/cpf-asm?label=Downloads%2Fm%C3%AAs&color=10243A)](https://www.npmjs.com/package/cpf-asm)
+[![License](https://img.shields.io/github/license/yangoocontabilidade/cpf-asm)](https://github.com/yangoocontabilidade/cpf-asm)
+
+Validador de CPF em Assembly e WebAssembly, sem dependências. Verifica formato, dígitos repetidos e dígitos verificadores, calcula verificadores e formata o CPF. Compatível com Node.js, navegadores, Deno e Bun, além da implementação nativa para outras linguagens.
+
+```bash
+npm install cpf-asm
+```
+
+[GitHub](https://github.com/yangoocontabilidade/cpf-asm) · [NPM](https://www.npmjs.com/package/cpf-asm)
+
 <div align="center">
 
 [![NPM Profile](https://img.shields.io/badge/NPM-yangoo--contabilidade-CB3837?style=for-the-badge&logo=npm&logoColor=white)](https://www.npmjs.com/~yangoo-contabilidade)
 
 </div>
+
+Os indicadores dinâmicos dependem dos dados do GitHub e do NPM e da disponibilidade dos serviços externos. O contador de visualizações não representa necessariamente visitantes únicos.
 
 ## Contabilidade e tecnologia tributária
 
@@ -235,6 +296,7 @@ A Yangoo atende empresas e profissionais de diferentes segmentos.
 | Infoprodutores | Desenvolvedores |
 | Afiliados e coprodutores | Empresas de software |
 | Criadores de conteúdo | SaaS e startups |
+| Lançadores | EdTechs |
 | YouTubers | Empresas de tecnologia |
 | Agências de marketing | Gestores de automação |
 | Gestores de tráfego | Profissionais liberais |
@@ -294,7 +356,7 @@ Desenvolvedores, contadores, pesquisadores e demais profissionais podem contribu
 - 📚 Contribua com documentação.
 - 🧪 Desenvolva testes e exemplos de implementação.
 
-Consulte o README, a documentação e a licença de cada repositório antes de utilizar, modificar ou distribuir seus recursos.
+Consulte o README, a documentação e a licença de cada repositório antes de utilizar, modificar ou distribuir seus recursos. A disponibilidade pública de um repositório não implica, por si só, uma licença de código aberto.
 
 ## Conteúdos e conhecimento
 
@@ -307,6 +369,29 @@ Acesse nosso site e acompanhe nossas redes sociais.
 [![Website](https://img.shields.io/badge/Portal_Yangoo-10243A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://yangoocontabilidadedigital.com/)
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@yangoocontabilidadedigital)
 [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/yangoocontabilidadedigital/)
+
+</div>
+
+## Redes sociais e canais oficiais
+
+<div align="center">
+
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/yangoocontabilidadedigital/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/company/yangoo-assessoria/)
+[![Facebook](https://img.shields.io/badge/Facebook-0866FF?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/yangooassessoria/)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@yangoocontabilidadedigital)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/yangoo_oficial)
+[![Threads](https://img.shields.io/badge/Threads-000000?style=for-the-badge&logo=threads&logoColor=white)](https://www.threads.com/@yangoocontabilidadedigital)
+[![Medium](https://img.shields.io/badge/Medium-000000?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@yangoo)
+[![Quora](https://img.shields.io/badge/Quora-B92B27?style=for-the-badge&logo=quora&logoColor=white)](https://pt.quora.com/profile/Yangoo-Contabilidade-Digital)
+[![Pinterest](https://img.shields.io/badge/Pinterest-BD081C?style=for-the-badge&logo=pinterest&logoColor=white)](https://br.pinterest.com/yangooassessoria/_created/)
+[![Google Maps](https://img.shields.io/badge/Google_Maps-4285F4?style=for-the-badge&logo=googlemaps&logoColor=white)](https://www.google.com/maps/place/Yangoo+Contabilidade+Digital+-+Matriz+Itapema+SC/@-27.139166,-48.5971581,17z/data=!3m1!4b1!4m6!3m5!1s0x94d8b18a0624588f:0x6df515554c301f09!8m2!3d-27.139166!4d-48.5971581!16s%2Fg%2F11qj26_k1h)
+
+[![Website](https://img.shields.io/badge/Website-10243A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://yangoocontabilidadedigital.com/)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/554734300123)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/yangoocontabilidade)
+[![NPM](https://img.shields.io/badge/NPM-CB3837?style=for-the-badge&logo=npm&logoColor=white)](https://www.npmjs.com/~yangoo-contabilidade)
+[![Email](https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:yangooassessoria@gmail.com)
 
 </div>
 
@@ -336,6 +421,13 @@ Os projetos independentes relacionados a sistemas e ferramentas governamentais n
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=flat-square&logo=whatsapp&logoColor=white)](https://wa.me/554734300123)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/yangoocontabilidade)
 [![NPM](https://img.shields.io/badge/NPM-CB3837?style=flat-square&logo=npm&logoColor=white)](https://www.npmjs.com/~yangoo-contabilidade)
+[![X](https://img.shields.io/badge/X-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/yangoo_oficial)
+[![Threads](https://img.shields.io/badge/Threads-000000?style=flat-square&logo=threads&logoColor=white)](https://www.threads.com/@yangoocontabilidadedigital)
+[![Medium](https://img.shields.io/badge/Medium-000000?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@yangoo)
+[![Quora](https://img.shields.io/badge/Quora-B92B27?style=flat-square&logo=quora&logoColor=white)](https://pt.quora.com/profile/Yangoo-Contabilidade-Digital)
+[![Pinterest](https://img.shields.io/badge/Pinterest-BD081C?style=flat-square&logo=pinterest&logoColor=white)](https://br.pinterest.com/yangooassessoria/_created/)
+[![Google Maps](https://img.shields.io/badge/Google_Maps-4285F4?style=flat-square&logo=googlemaps&logoColor=white)](https://www.google.com/maps/place/Yangoo+Contabilidade+Digital+-+Matriz+Itapema+SC/@-27.139166,-48.5971581,17z/data=!3m1!4b1!4m6!3m5!1s0x94d8b18a0624588f:0x6df515554c301f09!8m2!3d-27.139166!4d-48.5971581!16s%2Fg%2F11qj26_k1h)
+[![Email](https://img.shields.io/badge/E--mail-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:yangooassessoria@gmail.com)
 
 Itapema/SC · Botucatu/SP · Brasília/DF
 
